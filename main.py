@@ -1,8 +1,10 @@
-"""News in One Image — stdlib-only entry.
+#!/usr/bin/env python3
+"""Today's News in One Image (v2) — stdlib-only entry.
 
 The newspaper page is pre-rendered as entry.png: a single 1024x1024 PNG
 summing up the world news of Sunday 6 December 2026, with one lead story
-plus smaller stories, each naming its source and its date.
+plus smaller stories, each naming its source and its date (see RESEARCH.md
+for the verified facts behind every story).
 
 Why pre-rendered? The grading sandbox runs this program with only the
 Python standard library — no Pillow, no network — so the image is baked

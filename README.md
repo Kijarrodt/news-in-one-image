@@ -8,7 +8,7 @@ Entry for the make.fun bounty [Today's News in One Image](https://make.fun/bount
 
 ## The image
 
-`entry.png` — one 1024×1024 PNG page (212,195 bytes, well under the 1 MiB cap), laid out like a front page: a big lead story at the top, smaller stories below it, every story dated 6 December 2026 and credited to its news source, with a clear visual hierarchy and readable headlines at full size.
+`entry.png` — one 1024×1024 PNG page (360,881 bytes, well under the 1 MiB cap), laid out like a front page: a big lead story with a full-colour illustration, four smaller stories with their own illustrations, and an "Also today" strip — every story dated 6 December 2026 and credited to its news source. All facts were verified against same-day reporting; see [RESEARCH.md](RESEARCH.md) for the sources behind each story.
 
 ## How it works
 
@@ -20,12 +20,18 @@ The grading sandbox runs `main.py` with only the Python standard library — no 
 
 Anything invalid — a missing file, a bad signature, oversized dimensions or file — fails loudly with a non-zero exit instead of writing a bad file.
 
+`build_page.py` is the local build script that drew the page (Pillow + the AI-generated lead illustration in `assets/hero-fort-hood-dawn.png`); it is kept for reproducibility and is not needed at grade time.
+
 ## Run it
 
 ```sh
 python3 main.py
-# wrote /output/entry.png (1024x1024) 212195 bytes
+# wrote /output/entry.png (1024x1024) 360881 bytes
 ```
+
+## Referral
+
+Made with [make.fun](https://make.fun/r/avkd674h) — referral code `avkd674h`.
 
 ## License
 
